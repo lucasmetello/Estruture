@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estruture+ | Consultoria em Processos e Automação</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#001a4d',
+                        secondary: '#00d9ff',
+                        dark: '#2a2a2a',
+                        light: '#f5f5f5',
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                        inter: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .font-poppins { font-family: 'Poppins', sans-serif; }
+    </style>
+</head>
+<body class="bg-white text-dark">
+
+    <!-- Header -->
+    <header class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <span class="text-2xl font-bold font-poppins text-primary">Estruture<span class="text-secondary">+</span></span>
+            </div>
+            <nav class="hidden md:flex space-x-8 font-medium">
+                <a href="#" class="hover:text-secondary transition">Soluções</a>
+                <a href="#" class="hover:text-secondary transition">Serviços</a>
+                <a href="#" class="hover:text-secondary transition">Sobre</a>
+                <a href="#" class="hover:text-secondary transition">Blog</a>
+                <a href="#" class="hover:text-secondary transition">Contato</a>
+            </nav>
+            <a href="#" class="bg-primary text-white px-6 py-2 rounded-full font-semibold hover:bg-primary/90 transition">Solicitar Orçamento</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 md:pt-48 md:pb-32 overflow-hidden bg-primary text-white">
+        <div class="absolute inset-0 opacity-20">
+            <img src="src/img/hero-bg.png" alt="Background" class="w-full h-full object-cover">
+        </div>
+        <div class="container mx-auto px-6 relative z-10">
+            <div class="max-w-3xl">
+                <h1 class="text-5xl md:text-7xl font-bold font-poppins mb-6 leading-tight">
+                    Transformamos Processos em Resultados
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-300 mb-10">
+                    Consultoria especializada em processos e automações para impulsionar seu negócio com tecnologia de ponta.
+                </p>
+                
+                <!-- Stats -->
+                <div class="grid grid-cols-3 gap-8 mb-12 py-8 border-y border-white/10">
+                    <div>
+                        <div class="text-3xl md:text-4xl font-bold text-secondary mb-1">500+</div>
+                        <p class="text-sm text-gray-400 uppercase tracking-wider">Projetos</p>
+                    </div>
+                    <div>
+                        <div class="text-3xl md:text-4xl font-bold text-secondary mb-1">98%</div>
+                        <p class="text-sm text-gray-400 uppercase tracking-wider">Satisfação</p>
+                    </div>
+                    <div>
+                        <div class="text-3xl md:text-4xl font-bold text-secondary mb-1">2M+</div>
+                        <p class="text-sm text-gray-400 uppercase tracking-wider">Horas Salvas</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#" class="bg-secondary text-primary px-8 py-4 rounded-lg font-bold text-lg text-center hover:bg-secondary/90 transition">Comece Agora</a>
+                    <a href="#" class="border border-white text-white px-8 py-4 rounded-lg font-bold text-lg text-center hover:bg-white/10 transition">Saiba Mais</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-24 bg-light">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-5xl font-bold font-poppins text-primary mb-4">Nossos Serviços</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto text-lg">Soluções completas para estruturar e escalar sua operação.</p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition group">
+                    <div class="w-16 h-16 bg-primary/5 rounded-xl flex items-center justify-center mb-6 group-hover:bg-secondary/20 transition">
+                        <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold font-poppins mb-4">Otimização de Processos</h3>
+                    <p class="text-gray-600 mb-6">Análise profunda e redesenho de fluxos para máxima eficiência operacional.</p>
+                    <img src="src/img/process-optimization.jpg" alt="Otimização" class="rounded-lg w-full h-48 object-cover">
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition group">
+                    <div class="w-16 h-16 bg-primary/5 rounded-xl flex items-center justify-center mb-6 group-hover:bg-secondary/20 transition">
+                        <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold font-poppins mb-4">Automação de Fluxos</h3>
+                    <p class="text-gray-600 mb-6">Elimine tarefas repetitivas com integrações inteligentes e bots personalizados.</p>
+                    <img src="src/img/automation.jpg" alt="Automação" class="rounded-lg w-full h-48 object-cover">
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition group">
+                    <div class="w-16 h-16 bg-primary/5 rounded-xl flex items-center justify-center mb-6 group-hover:bg-secondary/20 transition">
+                        <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold font-poppins mb-4">Consultoria Estratégica</h3>
+                    <p class="text-gray-600 mb-6">Planejamento focado em crescimento sustentável e transformação digital.</p>
+                    <img src="src/img/benefits.png" alt="Estratégia" class="rounded-lg w-full h-48 object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-secondary">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-5xl font-bold font-poppins text-primary mb-8">Pronto para transformar seus processos?</h2>
+            <p class="text-primary/80 text-xl mb-10 max-w-2xl mx-auto font-medium">Junte-se a centenas de empresas que já escalaram seus resultados com a Estruture+.</p>
+            <a href="#" class="bg-primary text-white px-10 py-4 rounded-full font-bold text-xl hover:bg-primary/90 transition shadow-lg">Falar com um Especialista</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-16">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-2">
+                    <span class="text-3xl font-bold font-poppins text-white mb-6 block">Estruture<span class="text-secondary">+</span></span>
+                    <p class="text-gray-400 max-w-sm">Sua parceira global em consultoria tech e otimização de processos. Transformando o futuro dos negócios hoje.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6 text-lg">Links Rápidos</h4>
+                    <ul class="space-y-4 text-gray-400">
+                        <li><a href="#" class="hover:text-secondary transition">Soluções</a></li>
+                        <li><a href="#" class="hover:text-secondary transition">Casos de Sucesso</a></li>
+                        <li><a href="#" class="hover:text-secondary transition">Sobre Nós</a></li>
+                        <li><a href="#" class="hover:text-secondary transition">Carreiras</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6 text-lg">Contato</h4>
+                    <ul class="space-y-4 text-gray-400">
+                        <li>contato@estrutureplus.com</li>
+                        <li>+55 (11) 9999-9999</li>
+                        <li>São Paulo, SP - Brasil</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-white/10 text-center text-gray-500 text-sm">
+                <p>&copy; 2026 Estruture+ Consultoria. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
